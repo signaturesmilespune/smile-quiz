@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0e7ff"/><stop offset="100%" stop-color="#c7d2fe"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg5)"/>
+  <path d="M168 42 C152 42 145 58 148 78 C150 92 162 100 200 100 C238 100 250 92 252 78 C255 58 248 42 232 42 C218 42 210 49 200 49 C190 49 182 42 168 42 Z" fill="#ffffff" stroke="#4338ca" stroke-width="4.5"/>
+  <rect x="184" y="102" width="32" height="72" rx="8" fill="#94a3b8" stroke="#334155" stroke-width="3.5"/>
+  <path d="M180 116 L220 122 M180 132 L220 138 M180 148 L220 154 M180 164 L220 170" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#3730a3" text-anchor="middle">STRONG FIXED DENTAL IMPLANTS</text>
+</svg>

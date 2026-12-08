@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffe4e6"/><stop offset="100%" stop-color="#fecdd3"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg8)"/>
+  <path d="M120 120 Q160 95 200 112 Q240 95 280 120 L280 165 L120 165 Z" fill="#fb7185"/>
+  <rect x="148" y="54" width="46" height="62" rx="16" fill="#ffffff" stroke="#e11d48" stroke-width="4"/>
+  <rect x="206" y="54" width="46" height="62" rx="16" fill="#ffffff" stroke="#e11d48" stroke-width="4"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#9f1239" text-anchor="middle">HEALTHY PINK GUMS MATTER</text>
+</svg>

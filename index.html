@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Smile IQ Challenge | Signature Smiles Dental Clinic, Dhanori</title>
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    :root {
+      --brand-teal: #0b9ea9;
+      --brand-teal-dark: #077d87;
+      --brand-navy: #1d355e;
+      --brand-navy-light: #2b4c80;
+      --bg: #f0f9fa;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(160deg, #e0f5f7 0%, #f0f9ff 55%, #f8fafc 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      margin: auto;
+    }
+
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--card);
+      padding: 10px 14px;
+      border-radius: 18px;
+      box-shadow: 0 4px 16px rgba(11, 158, 169, 0.10);
+      border: 1px solid rgba(11, 158, 169, 0.15);
+      margin-bottom: 14px;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      object-fit: contain;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--brand-navy);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .pill {
+      background: #e0f5f7;
+      color: var(--brand-teal-dark);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid rgba(11, 158, 169, 0.25);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 22px 20px;
+      box-shadow: 0 10px 28px rgba(29, 53, 94, 0.08);
+      border: 1px solid rgba(226, 232, 240, 0.85);
+      animation: fadeUp 0.25s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-logo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .hero-logo {
+      width: 116px;
+      height: 116px;
+      object-fit: contain;
+      border-radius: 18px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #e0f5f7;
+      color: var(--brand-teal-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 25px;
+      line-height: 1.25;
+      color: var(--brand-navy);
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .feature-list {
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+      padding: 5px 0;
+      font-weight: 500;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--brand-teal);
+      flex-shrink: 0;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 18px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-teal) 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(11, 158, 169, 0.25);
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: var(--brand-navy);
+      margin-top: 10px;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--brand-navy);
+      border: 2px solid #bae6fd;
+      margin-top: 10px;
+    }
+
+    .progress-wrap {
+      margin-bottom: 14px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--brand-navy), var(--brand-teal));
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .topic-img {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      display: block;
+      background: #e0f5f7;
+    }
+
+    .cat-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-teal-dark);
+      background: #e0f5f7;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-text {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 16px;
+      color: var(--brand-navy);
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      line-height: 1.35;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--brand-teal);
+      background: #f0f9fa;
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: #14532d;
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+      color: #7f1d1d;
+    }
+
+    .opt-btn:disabled { cursor: default; }
+
+    .feedback-box {
+      margin-top: 16px;
+      border-radius: 16px;
+      padding: 15px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      animation: fadeUp 0.2s ease;
+    }
+
+    .feedback-status {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .feedback-status.ok { color: var(--success); }
+    .feedback-status.no { color: var(--danger); }
+
+    .feedback-overview {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .tip-pill {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+
+    .clinic-note {
+      font-size: 12.5px;
+      color: var(--brand-navy);
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .score-circle {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-teal) 100%);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+      box-shadow: 0 8px 20px rgba(11, 158, 169, 0.25);
+    }
+
+    .score-num { font-size: 30px; font-weight: 800; line-height: 1; }
+    .score-lbl { font-size: 11px; font-weight: 700; opacity: 0.9; margin-top: 3px; }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 16px;
+      line-height: 1.5;
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand-bar">
+      <div class="brand-left">
+        <img class="brand-logo" src="images/logo.png" alt="Signature Smiles Logo" />
+        <div>
+          <div class="brand-title">Signature Smiles</div>
+          <div class="brand-sub">By Dr. Pranita Jain • Dhanori, Pune</div>
+        </div>
+      </div>
+      <div class="pill">Smile IQ</div>
+    </div>
+
+    <!-- START SCREEN -->
+    <div id="start-screen" class="card" style="text-align:center;">
+      <div class="hero-logo-wrap">
+        <img class="hero-logo" src="images/logo.png" alt="Signature Smiles Dental Clinic" />
+      </div>
+      <div class="hero-badge">Waiting Lounge Quick Game • 60 Secs</div>
+      <h1>Test Your Smile IQ!</h1>
+      <p class="lead">
+        Waiting for your turn? Play this quick 5-question dental myth-buster game to unlock healthy smile tips for you and your family.
+      </p>
+      <div class="feature-list">
+        <div class="feature-item"><span class="dot"></span><span>5 fun questions picked fresh each round</span></div>
+        <div class="feature-item"><span class="dot"></span><span>Instant myth vs. fact breakdown</span></div>
+        <div class="feature-item"><span class="dot"></span><span>Practical everyday tooth &amp; gum tips</span></div>
+      </div>
+      <button class="btn btn-primary" onclick="startQuiz()">Start 5-Question Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="card hidden">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="q-counter">Question 1 of 5</span>
+          <span id="score-live">Score: 0</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <img id="q-image" class="topic-img" src="" alt="Dental care illustration" />
+      <div id="q-category" class="cat-tag"></div>
+      <div id="q-text" class="q-text"></div>
+      <div id="options-list" class="options"></div>
+
+      <div id="feedback-box" class="feedback-box hidden">
+        <div id="feedback-status" class="feedback-status"></div>
+        <div id="feedback-overview" class="feedback-overview"></div>
+        <div id="feedback-tip" class="tip-pill"></div>
+        <div id="feedback-clinic" class="clinic-note"></div>
+        <button id="next-btn" class="btn btn-primary" onclick="nextQuestion()">Next Question</button>
+      </div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="card hidden" style="text-align:center;">
+      <div class="score-circle">
+        <div id="final-score" class="score-num">5/5</div>
+        <div class="score-lbl">SMILE IQ</div>
+      </div>
+      <h1 id="result-title">Smile Champion!</h1>
+      <p id="result-msg" class="lead"></p>
+
+      <a class="btn btn-primary" href="https://clinicia.com/calendar/book?u=60616" target="_blank" rel="noopener">
+        Book Next Checkup Online
+      </a>
+      <a class="btn btn-outline" href="https://search.google.com/local/writereview?placeid=ChIJ9fzpM-HHwjsRgjCYneeCpzg" target="_blank" rel="noopener">
+        Loved Your Visit? Rate Us on Google
+      </a>
+      <a class="btn btn-outline" href="https://wa.me/917000537039?text=Hi%20Dr.%20Pranita%2C%20I%20just%20played%20the%20Smile%20Quiz%20at%20Signature%20Smiles!" target="_blank" rel="noopener">
+        Ask Dr. Pranita on WhatsApp
+      </a>
+      <button class="btn btn-secondary" onclick="startQuiz()">Play Another Round</button>
+    </div>
+
+    <div class="footer">
+      <strong>Signature Smiles Dental Clinic by Dr. Pranita Jain</strong><br/>
+      Shop C-14, Gini Belvista, Near Spot 11, Dhanori, Pune<br/>
+      Call: +91 70005 37039 • Timings: 10:00 AM – 1:30 PM &amp; 6:00 PM – 9:00 PM
+    </div>
+  </div>
+
+  <script>
+    const FALLBACK_QUESTIONS = [
+  {
+    "id": "rct",
+    "category": "Root Canal Truths",
+    "image": "images/rct.svg",
+    "question": "Myth or Fact: Does a modern single-sitting Root Canal Treatment (RCT) hurt more than living with a severe toothache?",
+    "options": [
+      "It is very painful and takes 6 to 7 visits",
+      "Fact: Modern RCT relieves toothache pain comfortably under local anesthesia",
+      "Pulling out the tooth is always better than an RCT"
+    ],
+    "correctIndex": 1,
+    "overview": "A root canal actually removes the infected nerve causing your pain\u2014it does not cause pain. With modern digital diagnostics and gentle local anesthesia, most RCTs are completed comfortably in 1 to 2 sittings while saving your natural tooth.",
+    "bestPractice": "Never ignore lingering sensitivity to hot tea or coffee or pain while chewing\u2014early care saves the tooth and prevents swelling.",
+    "clinicNote": "At Signature Smiles, Dhanori, Dr. Pranita Jain uses magnification loupes and rotary instruments for gentle, precise single-sitting RCTs."
+  },
+  {
+    "id": "kids",
+    "category": "Kids Dental Care",
+    "image": "images/kids.svg",
+    "question": "Since children's milk (baby) teeth eventually fall out, do cavities in them really need dental treatment?",
+    "options": [
+      "No, they will fall out on their own anyway",
+      "Only if the child wakes up crying at night",
+      "Yes! Untreated cavities can damage permanent teeth growing underneath"
+    ],
+    "correctIndex": 2,
+    "overview": "Milk teeth hold the exact space needed for permanent adult teeth to erupt straight. Deep decay in baby teeth can cause infection, affect chewing and speech, and harm the developing permanent tooth bud right below.",
+    "bestPractice": "Bring children for a fun, painless checkup by age 1 or when their first teeth appear, and supervise brushing until age 7.",
+    "clinicNote": "We make first dental visits playful and stress-free\u2014every little champ at Signature Smiles earns a Smile Certificate!"
+  },
+  {
+    "id": "scaling",
+    "category": "Gum Health & Scaling",
+    "image": "images/scaling.svg",
+    "question": "Does professional teeth cleaning (ultrasonic scaling) loosen your teeth or scratch tooth enamel?",
+    "options": [
+      "No\u2014it safely removes hardened tartar that actually causes gum disease",
+      "Yes, scaling thins the enamel layer",
+      "Only people with yellow teeth need scaling"
+    ],
+    "correctIndex": 0,
+    "overview": "Ultrasonic scalers use gentle water vibrations to dislodge calcified tartar (calculus) without cutting tooth enamel. Teeth only feel slightly 'different' for a day because thick tartar buildup between gaps has been removed.",
+    "bestPractice": "Get professional scaling and polishing every 6 months\u2014even if you brush twice daily, tartar forms in hard-to-reach spots.",
+    "clinicNote": "Gentle, painless ultrasonic scaling at Signature Smiles keeps gums pink, firm, and free from bleeding or bad breath."
+  },
+  {
+    "id": "aligners",
+    "category": "Smile Design & Aligners",
+    "image": "images/aligners.svg",
+    "question": "Can adults straighten crooked teeth or close front tooth gaps without wearing metal braces?",
+    "options": [
+      "No, braces only work for teenagers",
+      "Yes, custom clear aligners and ceramic veneers can transform smiles discreetly",
+      "Teeth cannot move once you cross age 25"
+    ],
+    "correctIndex": 1,
+    "overview": "Healthy teeth can be aligned at any age! Transparent, removable clear aligners gradually shift teeth without wires, while ultra-thin ceramic veneers can fix chipped, stained, or spaced teeth in just a couple of visits.",
+    "bestPractice": "If using clear aligners, wear them 20\u201322 hours a day and remove them only while eating or brushing.",
+    "clinicNote": "Dr. Pranita Jain offers 3D digital smile previews at our Dhanori clinic so you can see your future smile before starting."
+  },
+  {
+    "id": "implants",
+    "category": "Tooth Replacement",
+    "image": "images/implants.svg",
+    "question": "What happens if you leave a missing back tooth empty for years without replacing it?",
+    "options": [
+      "Nothing, back teeth aren't visible anyway",
+      "Nearby teeth tilt into the gap, weakening your bite and jawbone",
+      "A new natural tooth eventually grows back"
+    ],
+    "correctIndex": 1,
+    "overview": "When a tooth is missing, neighboring teeth drift into the empty space and the opposing tooth over-erupts, leading to food lodgement, decay, and jawbone shrinkage over time.",
+    "bestPractice": "Replace missing teeth promptly with a fixed dental implant or zirconia bridge to preserve chewing strength and facial support.",
+    "clinicNote": "Signature Smiles provides custom titanium dental implants and natural-looking zirconia crowns built for long-term comfort."
+  },
+  {
+    "id": "brushing",
+    "category": "Daily Oral Habits",
+    "image": "images/brushing.svg",
+    "question": "Which daily brushing habit actually harms your teeth over time?",
+    "options": [
+      "Brushing gently for 2 minutes with a soft-bristle brush",
+      "Scrubbing hard with a hard-bristle toothbrush right after acidic drinks",
+      "Replacing your toothbrush every 3 months"
+    ],
+    "correctIndex": 1,
+    "overview": "Hard bristles combined with heavy horizontal scrubbing wear away protective enamel near the gumline (abrasion), causing sharp sensitivity to cold water and receding gums.",
+    "bestPractice": "Use a soft-bristle brush at a 45-degree angle to the gums, and wait 30 minutes after citrus fruits or soda before brushing.",
+    "clinicNote": "Experiencing cold sensitivity? Quick desensitizing care or tooth-colored bonding at Signature Smiles brings instant relief."
+  },
+  {
+    "id": "wisdom",
+    "category": "Wisdom Teeth",
+    "image": "images/wisdom.svg",
+    "question": "When does a wisdom tooth (third molar) need to be evaluated by a dentist?",
+    "options": [
+      "Only when your face swells up completely",
+      "When it grows sideways, traps food, or causes recurring gum soreness",
+      "Wisdom teeth never cause problems in adults"
+    ],
+    "correctIndex": 1,
+    "overview": "Because wisdom teeth erupt last (usually ages 17\u201325), there is often limited jaw space. Partially erupted wisdom teeth create a gum flap that traps bacteria, causing recurrent pain and decay in the healthy molar next to it.",
+    "bestPractice": "A quick digital X-ray helps check if your wisdom tooth is erupting straight or needs a smooth, planned removal.",
+    "clinicNote": "Dr. Pranita Jain and our surgical team ensure gentle, anxiety-free wisdom tooth care with clear post-op recovery steps."
+  },
+  {
+    "id": "bleeding",
+    "category": "Gum Warning Signs",
+    "image": "images/bleeding.svg",
+    "question": "If your gums bleed slightly while brushing, what should you do?",
+    "options": [
+      "Stop brushing that area completely until bleeding stops",
+      "Keep brushing gently and schedule a dental gum checkup",
+      "Rinse only with hot salt water and ignore it for a year"
+    ],
+    "correctIndex": 1,
+    "overview": "Bleeding gums are the earliest sign of gingivitis (plaque-induced gum inflammation). Stopping brushing allows more plaque to accumulate, worsening gum swelling and bone loss.",
+    "bestPractice": "Brush gently along the gumline twice daily, floss or use interdental brushes, and get a professional checkup early.",
+    "clinicNote": "Early gum care at Signature Smiles, Dhanori reverses gingivitis completely without invasive procedures."
+  }
+];
+
+    let allQuestions = FALLBACK_QUESTIONS;
+    let roundQuestions = [];
+    let currentIndex = 0;
+    let score = 0;
+    let answered = false;
+
+    fetch("questions.json")
+      .then(res => res.ok ? res.json() : null)
+      .then(data => { if (Array.isArray(data) && data.length >= 5) allQuestions = data; })
+      .catch(() => {});
+
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function startQuiz() {
+      roundQuestions = shuffle(allQuestions).slice(0, 5);
+      currentIndex = 0;
+      score = 0;
+      document.getElementById("start-screen").classList.add("hidden");
+      document.getElementById("result-screen").classList.add("hidden");
+      document.getElementById("quiz-screen").classList.remove("hidden");
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      answered = false;
+      const q = roundQuestions[currentIndex];
+      document.getElementById("q-counter").textContent = `Question ${currentIndex + 1} of ${roundQuestions.length}`;
+      document.getElementById("score-live").textContent = `Score: ${score}`;
+      document.getElementById("progress-fill").style.width = `${((currentIndex) / roundQuestions.length) * 100}%`;
+
+      document.getElementById("q-image").src = q.image;
+      document.getElementById("q-category").textContent = q.category;
+      document.getElementById("q-text").textContent = q.question;
+      document.getElementById("feedback-box").classList.add("hidden");
+
+      const optsDiv = document.getElementById("options-list");
+      optsDiv.innerHTML = "";
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.textContent = optText;
+        btn.onclick = () => selectAnswer(idx);
+        optsDiv.appendChild(btn);
+      });
+    }
+
+    function selectAnswer(selectedIdx) {
+      if (answered) return;
+      answered = true;
+      const q = roundQuestions[currentIndex];
+      const buttons = document.querySelectorAll(".opt-btn");
+      const isCorrect = selectedIdx === q.correctIndex;
+
+      if (isCorrect) score++;
+      document.getElementById("score-live").textContent = `Score: ${score}`;
+      document.getElementById("progress-fill").style.width = `${((currentIndex + 1) / roundQuestions.length) * 100}%`;
+
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === q.correctIndex) btn.classList.add("correct");
+        else if (idx === selectedIdx && !isCorrect) btn.classList.add("wrong");
+      });
+
+      const statusEl = document.getElementById("feedback-status");
+      statusEl.textContent = isCorrect ? "Spot On! That's Right." : "Not Quite — Here's the Dental Fact:";
+      statusEl.className = "feedback-status " + (isCorrect ? "ok" : "no");
+
+      document.getElementById("feedback-overview").textContent = q.overview;
+      document.getElementById("feedback-tip").innerHTML = "<strong>Best Practice:</strong> " + q.bestPractice;
+      document.getElementById("feedback-clinic").textContent = q.clinicNote;
+      document.getElementById("next-btn").textContent =
+        currentIndex < roundQuestions.length - 1 ? "Next Question" : "See My Smile IQ Score";
+
+      document.getElementById("feedback-box").classList.remove("hidden");
+    }
+
+    function nextQuestion() {
+      currentIndex++;
+      if (currentIndex < roundQuestions.length) {
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      document.getElementById("quiz-screen").classList.add("hidden");
+      document.getElementById("result-screen").classList.remove("hidden");
+      document.getElementById("final-score").textContent = `${score}/${roundQuestions.length}`;
+
+      let title = "Smile Learner!";
+      let msg = "Good effort! Feel free to ask Dr. Pranita Jain any questions about your teeth or gums during your consultation today.";
+      if (score >= 4) {
+        title = "Smile Champion!";
+        msg = "Impressive dental knowledge! Keep up your twice-daily gentle brushing and 6-month checkups to keep your smile healthy.";
+      } else if (score >= 2) {
+        title = "Smile Explorer!";
+        msg = "Nice job busting a few common dental myths! Small daily habits make a big difference for lifelong oral health.";
+      }
+
+      document.getElementById("result-title").textContent = title;
+      document.getElementById("result-msg").textContent = msg;
+    }
+  </script>
+</body>
+</html>

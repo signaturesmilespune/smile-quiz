@@ -1,0 +1,122 @@
+[
+  {
+    "id": "rct",
+    "category": "Root Canal Truths",
+    "image": "images/rct.svg",
+    "question": "Myth or Fact: Does a modern single-sitting Root Canal Treatment (RCT) hurt more than living with a severe toothache?",
+    "options": [
+      "It is very painful and takes 6 to 7 visits",
+      "Fact: Modern RCT relieves toothache pain comfortably under local anesthesia",
+      "Pulling out the tooth is always better than an RCT"
+    ],
+    "correctIndex": 1,
+    "overview": "A root canal actually removes the infected nerve causing your pain\u2014it does not cause pain. With modern digital diagnostics and gentle local anesthesia, most RCTs are completed comfortably in 1 to 2 sittings while saving your natural tooth.",
+    "bestPractice": "Never ignore lingering sensitivity to hot tea or coffee or pain while chewing\u2014early care saves the tooth and prevents swelling.",
+    "clinicNote": "At Signature Smiles, Dhanori, Dr. Pranita Jain uses magnification loupes and rotary instruments for gentle, precise single-sitting RCTs."
+  },
+  {
+    "id": "kids",
+    "category": "Kids Dental Care",
+    "image": "images/kids.svg",
+    "question": "Since children's milk (baby) teeth eventually fall out, do cavities in them really need dental treatment?",
+    "options": [
+      "No, they will fall out on their own anyway",
+      "Only if the child wakes up crying at night",
+      "Yes! Untreated cavities can damage permanent teeth growing underneath"
+    ],
+    "correctIndex": 2,
+    "overview": "Milk teeth hold the exact space needed for permanent adult teeth to erupt straight. Deep decay in baby teeth can cause infection, affect chewing and speech, and harm the developing permanent tooth bud right below.",
+    "bestPractice": "Bring children for a fun, painless checkup by age 1 or when their first teeth appear, and supervise brushing until age 7.",
+    "clinicNote": "We make first dental visits playful and stress-free\u2014every little champ at Signature Smiles earns a Smile Certificate!"
+  },
+  {
+    "id": "scaling",
+    "category": "Gum Health & Scaling",
+    "image": "images/scaling.svg",
+    "question": "Does professional teeth cleaning (ultrasonic scaling) loosen your teeth or scratch tooth enamel?",
+    "options": [
+      "No\u2014it safely removes hardened tartar that actually causes gum disease",
+      "Yes, scaling thins the enamel layer",
+      "Only people with yellow teeth need scaling"
+    ],
+    "correctIndex": 0,
+    "overview": "Ultrasonic scalers use gentle water vibrations to dislodge calcified tartar (calculus) without cutting tooth enamel. Teeth only feel slightly 'different' for a day because thick tartar buildup between gaps has been removed.",
+    "bestPractice": "Get professional scaling and polishing every 6 months\u2014even if you brush twice daily, tartar forms in hard-to-reach spots.",
+    "clinicNote": "Gentle, painless ultrasonic scaling at Signature Smiles keeps gums pink, firm, and free from bleeding or bad breath."
+  },
+  {
+    "id": "aligners",
+    "category": "Smile Design & Aligners",
+    "image": "images/aligners.svg",
+    "question": "Can adults straighten crooked teeth or close front tooth gaps without wearing metal braces?",
+    "options": [
+      "No, braces only work for teenagers",
+      "Yes, custom clear aligners and ceramic veneers can transform smiles discreetly",
+      "Teeth cannot move once you cross age 25"
+    ],
+    "correctIndex": 1,
+    "overview": "Healthy teeth can be aligned at any age! Transparent, removable clear aligners gradually shift teeth without wires, while ultra-thin ceramic veneers can fix chipped, stained, or spaced teeth in just a couple of visits.",
+    "bestPractice": "If using clear aligners, wear them 20\u201322 hours a day and remove them only while eating or brushing.",
+    "clinicNote": "Dr. Pranita Jain offers 3D digital smile previews at our Dhanori clinic so you can see your future smile before starting."
+  },
+  {
+    "id": "implants",
+    "category": "Tooth Replacement",
+    "image": "images/implants.svg",
+    "question": "What happens if you leave a missing back tooth empty for years without replacing it?",
+    "options": [
+      "Nothing, back teeth aren't visible anyway",
+      "Nearby teeth tilt into the gap, weakening your bite and jawbone",
+      "A new natural tooth eventually grows back"
+    ],
+    "correctIndex": 1,
+    "overview": "When a tooth is missing, neighboring teeth drift into the empty space and the opposing tooth over-erupts, leading to food lodgement, decay, and jawbone shrinkage over time.",
+    "bestPractice": "Replace missing teeth promptly with a fixed dental implant or zirconia bridge to preserve chewing strength and facial support.",
+    "clinicNote": "Signature Smiles provides custom titanium dental implants and natural-looking zirconia crowns built for long-term comfort."
+  },
+  {
+    "id": "brushing",
+    "category": "Daily Oral Habits",
+    "image": "images/brushing.svg",
+    "question": "Which daily brushing habit actually harms your teeth over time?",
+    "options": [
+      "Brushing gently for 2 minutes with a soft-bristle brush",
+      "Scrubbing hard with a hard-bristle toothbrush right after acidic drinks",
+      "Replacing your toothbrush every 3 months"
+    ],
+    "correctIndex": 1,
+    "overview": "Hard bristles combined with heavy horizontal scrubbing wear away protective enamel near the gumline (abrasion), causing sharp sensitivity to cold water and receding gums.",
+    "bestPractice": "Use a soft-bristle brush at a 45-degree angle to the gums, and wait 30 minutes after citrus fruits or soda before brushing.",
+    "clinicNote": "Experiencing cold sensitivity? Quick desensitizing care or tooth-colored bonding at Signature Smiles brings instant relief."
+  },
+  {
+    "id": "wisdom",
+    "category": "Wisdom Teeth",
+    "image": "images/wisdom.svg",
+    "question": "When does a wisdom tooth (third molar) need to be evaluated by a dentist?",
+    "options": [
+      "Only when your face swells up completely",
+      "When it grows sideways, traps food, or causes recurring gum soreness",
+      "Wisdom teeth never cause problems in adults"
+    ],
+    "correctIndex": 1,
+    "overview": "Because wisdom teeth erupt last (usually ages 17\u201325), there is often limited jaw space. Partially erupted wisdom teeth create a gum flap that traps bacteria, causing recurrent pain and decay in the healthy molar next to it.",
+    "bestPractice": "A quick digital X-ray helps check if your wisdom tooth is erupting straight or needs a smooth, planned removal.",
+    "clinicNote": "Dr. Pranita Jain and our surgical team ensure gentle, anxiety-free wisdom tooth care with clear post-op recovery steps."
+  },
+  {
+    "id": "bleeding",
+    "category": "Gum Warning Signs",
+    "image": "images/bleeding.svg",
+    "question": "If your gums bleed slightly while brushing, what should you do?",
+    "options": [
+      "Stop brushing that area completely until bleeding stops",
+      "Keep brushing gently and schedule a dental gum checkup",
+      "Rinse only with hot salt water and ignore it for a year"
+    ],
+    "correctIndex": 1,
+    "overview": "Bleeding gums are the earliest sign of gingivitis (plaque-induced gum inflammation). Stopping brushing allows more plaque to accumulate, worsening gum swelling and bone loss.",
+    "bestPractice": "Brush gently along the gumline twice daily, floss or use interdental brushes, and get a professional checkup early.",
+    "clinicNote": "Early gum care at Signature Smiles, Dhanori reverses gingivitis completely without invasive procedures."
+  }
+]
