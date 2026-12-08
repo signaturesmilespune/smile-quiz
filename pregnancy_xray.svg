@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <defs><linearGradient id="bg20" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#ccfbf1"/></linearGradient></defs>
-  <rect width="400" height="220" rx="20" fill="url(#bg20)"/>
-  <path d="M200 44 L252 66 L252 112 C252 146 228 168 200 178 C172 168 148 146 148 112 L148 66 Z" fill="#ffffff" stroke="#1d355e" stroke-width="4.5"/>
-  <path d="M174 112 L192 130 L228 94" fill="none" stroke="#0b9ea9" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">SAFE CARE WHEN NEEDED</text>
-</svg>

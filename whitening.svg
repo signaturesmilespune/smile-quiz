@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <defs><linearGradient id="bg11" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef9c3"/><stop offset="100%" stop-color="#e0f5f7"/></linearGradient></defs>
-  <rect width="400" height="220" rx="20" fill="url(#bg11)"/>
-  <path d="M165 48 C145 48 132 65 135 88 C138 112 150 130 158 166 C161 178 172 178 176 164 L186 132 C192 122 208 122 214 132 L224 164 C228 178 239 178 242 166 C250 130 262 112 265 88 C268 65 255 48 235 48 C220 48 210 56 200 56 C190 56 180 48 165 48 Z" fill="#ffffff" stroke="#0b9ea9" stroke-width="5"/>
-  <path d="M112 64 L115 72 L123 75 L115 78 L112 86 L109 78 L101 75 L109 72 Z" fill="#f59e0b"/>
-  <path d="M286 58 L289 66 L297 69 L289 72 L286 80 L283 72 L275 69 L283 66 Z" fill="#0b9ea9"/>
-  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">SAFE ENAMEL CARE FIRST</text>
-</svg>
