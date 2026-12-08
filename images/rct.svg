@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#bae6fd"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg1)"/>
+  <circle cx="330" cy="45" r="35" fill="#ffffff" opacity="0.5"/>
+  <circle cx="65" cy="180" r="45" fill="#ffffff" opacity="0.4"/>
+  <path d="M165 48 C145 48 132 65 135 88 C138 112 150 130 158 168 C161 180 172 180 176 165 L186 132 C192 122 208 122 214 132 L224 165 C228 180 239 180 242 168 C250 130 262 112 265 88 C268 65 255 48 235 48 C220 48 210 56 200 56 C190 56 180 48 165 48 Z" fill="#ffffff" stroke="#0284c7" stroke-width="5"/>
+  <path d="M174 88 Q200 72 226 88" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M174 88 L167 156 M226 88 L233 156" stroke="#0ea5e9" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <circle cx="258" cy="56" r="18" fill="#10b981"/>
+  <path d="M250 56 L256 62 L267 50" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#0369a1" text-anchor="middle">SAVING YOUR NATURAL TOOTH</text>
+</svg>

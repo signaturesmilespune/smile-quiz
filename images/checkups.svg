@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg12" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#dcfce7"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg12)"/>
+  <rect x="115" y="42" width="170" height="132" rx="18" fill="#ffffff" stroke="#1d355e" stroke-width="4.5"/>
+  <rect x="115" y="42" width="170" height="36" rx="14" fill="#1d355e"/>
+  <text x="200" y="66" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">EVERY 6 MONTHS</text>
+  <path d="M168 124 L190 144 L234 102" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">ROUTINE PREVENTIVE CHECKUPS</text>
+</svg>

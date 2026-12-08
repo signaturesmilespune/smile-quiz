@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f5f7"/><stop offset="100%" stop-color="#bae6fd"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg9)"/>
+  <path d="M162 46 C144 46 134 62 136 84 C138 108 150 128 158 166 C161 178 172 178 176 164 L186 132 C192 122 208 122 214 132 L224 164 C228 178 239 178 242 166 C250 128 262 108 264 84 C266 62 256 46 238 46 C220 46 210 54 200 54 C190 54 180 46 162 46 Z" fill="#ffffff" stroke="#1d355e" stroke-width="5"/>
+  <path d="M136 84 C136 62 146 46 164 46 C180 46 190 54 200 54 C210 54 220 46 238 46 C254 46 264 62 264 84 L264 96 L136 96 Z" fill="#0b9ea9" opacity="0.22" stroke="#0b9ea9" stroke-width="3.5"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">PROTECTIVE DENTAL CROWNS</text>
+</svg>
