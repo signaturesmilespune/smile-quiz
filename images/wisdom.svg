@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <defs><linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffedd5"/><stop offset="100%" stop-color="#fed7aa"/></linearGradient></defs>
-  <rect width="400" height="220" rx="20" fill="url(#bg7)"/>
-  <path d="M135 55 C118 55 108 70 110 90 C112 110 122 126 128 158 C131 168 140 168 143 156 L151 128 C156 120 168 120 173 128 L181 156 C184 168 193 168 196 158 C202 126 212 110 214 90 C216 70 206 55 189 55 C177 55 169 62 162 62 C155 62 147 55 135 55 Z" fill="#ffffff" stroke="#ea580c" stroke-width="4.5"/>
-  <g transform="rotate(24 265 110)">
-    <path d="M242 62 C228 62 220 75 222 92 C224 108 232 122 237 148 C239 156 247 156 249 146 L256 124 C260 117 270 117 274 124 L281 146 C283 156 291 156 293 148 C298 122 306 108 308 92 C310 75 302 62 288 62 C278 62 271 68 265 68 C259 68 252 62 242 62 Z" fill="#fff7ed" stroke="#c2410c" stroke-width="4.5"/>
-  </g>
-  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#9a3412" text-anchor="middle">TIMELY WISDOM TOOTH CHECK</text>
-</svg>
