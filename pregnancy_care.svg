@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg17" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f5f7"/><stop offset="100%" stop-color="#fce7f3"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg17)"/>
+  <circle cx="175" cy="72" r="24" fill="#ffffff" stroke="#1d355e" stroke-width="4"/>
+  <path d="M175 96 C148 96 134 122 136 168 L214 168 C216 122 202 96 175 96 Z" fill="#ffffff" stroke="#1d355e" stroke-width="4"/>
+  <path d="M188 124 C208 124 218 140 214 164 L182 164 Z" fill="#e0f5f7" stroke="#0b9ea9" stroke-width="3"/>
+  <path d="M268 78 L272 87 L281 91 L272 95 L268 104 L264 95 L255 91 L264 87 Z" fill="#0b9ea9"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">EXPECTANT CARE &amp; CHECKUPS</text>
+</svg>

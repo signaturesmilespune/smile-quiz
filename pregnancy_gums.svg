@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg18" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffe4e6"/><stop offset="100%" stop-color="#e0f5f7"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg18)"/>
+  <path d="M118 122 Q160 94 200 112 Q240 94 282 122 L282 166 L118 166 Z" fill="#fda4af"/>
+  <rect x="148" y="54" width="46" height="62" rx="16" fill="#ffffff" stroke="#1d355e" stroke-width="4"/>
+  <rect x="206" y="54" width="46" height="62" rx="16" fill="#ffffff" stroke="#1d355e" stroke-width="4"/>
+  <path d="M276 62 C276 54 288 54 288 62 C288 70 276 76 276 76 C276 76 264 70 264 62 C264 54 276 54 276 62 Z" fill="#0b9ea9"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1d355e" text-anchor="middle">GENTLE PREGNANCY GUM CARE</text>
+</svg>

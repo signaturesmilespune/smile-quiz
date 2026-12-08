@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f0f9ff"/><stop offset="100%" stop-color="#ccfbf1"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg10)"/>
+  <rect x="122" y="54" width="66" height="92" rx="22" fill="#ffffff" stroke="#1d355e" stroke-width="4.5"/>
+  <rect x="212" y="54" width="66" height="92" rx="22" fill="#ffffff" stroke="#1d355e" stroke-width="4.5"/>
+  <path d="M200 36 L200 176" stroke="#0b9ea9" stroke-width="4" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <circle cx="200" cy="100" r="9" fill="#0b9ea9" opacity="0.2"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#077d87" text-anchor="middle">CLEANING BETWEEN TEETH</text>
+</svg>

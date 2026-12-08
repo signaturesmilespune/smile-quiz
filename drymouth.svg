@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg13" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#e0f5f7"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg13)"/>
+  <path d="M200 42 C175 74 156 96 156 122 C156 148 176 168 200 168 C224 168 244 148 244 122 C244 96 225 74 200 42 Z" fill="#ffffff" stroke="#0284c7" stroke-width="5"/>
+  <path d="M174 124 Q200 144 226 124" fill="none" stroke="#0b9ea9" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#0369a1" text-anchor="middle">HYDRATION &amp; SALIVA BALANCE</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs><linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ccfbf1"/><stop offset="100%" stop-color="#99f6e4"/></linearGradient></defs>
+  <rect width="400" height="220" rx="20" fill="url(#bg3)"/>
+  <path d="M165 48 C145 48 132 65 135 88 C138 112 150 130 158 166 C161 178 172 178 176 164 L186 132 C192 122 208 122 214 132 L224 164 C228 178 239 178 242 166 C250 130 262 112 265 88 C268 65 255 48 235 48 C220 48 210 56 200 56 C190 56 180 48 165 48 Z" fill="#ffffff" stroke="#0d9488" stroke-width="5"/>
+  <path d="M120 62 L134 62 M127 55 L127 69" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+  <path d="M270 54 L288 54 M279 45 L279 63" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="282" cy="115" r="10" fill="#38bdf8" opacity="0.7"/>
+  <circle cx="115" cy="120" r="8" fill="#38bdf8" opacity="0.7"/>
+  <text x="200" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#115e59" text-anchor="middle">GENTLE ULTRASONIC CLEANING</text>
+</svg>
